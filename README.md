@@ -5,7 +5,7 @@
 
 --------------------------
 ---------------------------------
-## A multiple channel one-to-one (Simultaneous Speech) two-way INTERCOM built around the AT89C52-PI24 MCU // AT89S52-PU24 (8052 Core) with an Embedded FM Radio Model.
+## A multiple channel one-to-one (Simultaneous Speech) two-way INTERCOM built around the AT89C52-PI24 MCU // AT89S52-PU24 (8052 Core) with an Embedded FM Radio Module.
 
 
 ### <p align="center">[Main Features](#main-features) **-** [Variations](#variations) **-** [PCB & Schematic](#pcb--schematic-designs) **-** [Assembly Instructions](#-assembly-instructions-) **-** [Case](#case-design) **-** [BOM [Table]](#bill-of-materials) **-** [BOM [CSV]](BOM/BOM.csv) **-** [Gerber Files](/Gerber%20Files/) **-** [BOM[XLSX]](BOM/BOM%20EXCEL.xlsx)</p>
