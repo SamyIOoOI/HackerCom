@@ -8,7 +8,7 @@
 ## A multiple channel one-to-one (Simultaneous Speech) two-way INTERCOM built around the AT89C52-PI24 MCU // AT89S52-PU24 (8052 Core) with an Embedded FM Radio Module.
 
 
-### <p align="center">[Main Features](#main-features) **-** [Variations](#variations) **-** [PCB & Schematic](#pcb--schematic-designs) **-** [Assembly Instructions](#-assembly-instructions-) **-** [Case](#case-design) **-** [BOM [Table]](#bill-of-materials) **-** [BOM [CSV]](BOM/BOM.csv) **-** [Gerber Files](/Gerber%20Files/) **-** [BOM[XLSX]](BOM/BOM%20EXCEL.xlsx)</p>
+### <p align="center">[Main Features](#main-features) **-** [Variations](#variations) **-** [PCB & Schematic](#pcb--schematic-designs) **-** [Assembly Instructions](#-assembly-instructions-) **-** [Case](#case-design) **-** [BOM [Table]](#bill-of-materials) **-** [BOM [CSV]](BOM/BOM.csv) **-** [Gerber Files](/Gerber%20Files/) **-** [BOM[XLSX]](BOM/BOM%20EXCEL.xlsx) **-** [Assembly CAD](/Assembly/) **-** [Case CAD & Fusion](/Fusion_Case_Cad/RetroCom%20Case%20CAD/) **-** [Kicad (Schematic & PCB)](/KiCad_PCB_Source/)</p>
 
 <p align="center">
 <img src="Graphics\Small Fusion Banner.png">&nbsp;&nbsp;&nbsp;&nbsp;<img src="Graphics\Small 8052 Banner.png">&nbsp;&nbsp;&nbsp;&nbsp;<img src="Graphics\Small KiCad Banner.png">
@@ -96,6 +96,8 @@ The design can be accessed via Fusion Share link on your browser through the [li
 -----------------------------
 
 ## = Assembly Instructions =
+
+<img src="Graphics\assembled.png">
 
 1- Connecting the PCB & Case
 
